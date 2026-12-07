@@ -16,9 +16,6 @@
   <img src="assets/principle-3.svg" width="32%" alt="Private by default: no analytics, no accounts. Your Mac keeps your data.">
 </p>
 
-<p align="center">
-  <img src="assets/now.svg" width="100%" alt="Now building: Cove's next update, a redesigned open island.">
-</p>
 
 <p align="center">
   <a href="https://ffbahamut.github.io/Cove/"><strong>Cove website</strong></a> ·
